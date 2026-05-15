@@ -1,0 +1,35 @@
+/*
+  These three lines MUST be at the very top.
+  They import all of Tailwind's default styles and utility classes.
+*/
+@import "tailwindcss";
+
+/* Your custom classes go here, AFTER the initial directives.
+  This ensures that when @apply is used, Tailwind already knows
+  what 'bg-blue-500', 'text-white', etc. mean.
+*/
+@layer components {
+  .btn-primary {
+    @apply inline-block bg-blue-500 text-white py-3 px-7 rounded-lg font-medium transition-all duration-300 hover:bg-blue-600 hover:-translate-y-0.5;
+  }
+
+  .btn-secondary {
+    @apply inline-block bg-white text-blue-500 py-3 px-7 rounded-lg font-medium border border-gray-200 shadow-sm transition-all duration-300 hover:bg-gray-100 hover:-translate-y-0.5;
+  }
+
+  .section-title {
+    @apply text-3xl md:text-4xl font-bold text-blue-900 text-center mb-4;
+  }
+
+  .section-subtitle {
+    @apply max-w-2xl mx-auto text-center;
+  }
+
+  .about-card {
+    @apply bg-white border border-gray-100 p-8 rounded-xl flex-1;
+  }
+
+  .dashboard-btn {
+    @apply mt-auto w-full flex items-center justify-center gap-2 bg-white text-slate-700 p-2.5 rounded-lg font-semibold border border-gray-200/80 hover:bg-gray-50 transition-colors;
+  }
+}
